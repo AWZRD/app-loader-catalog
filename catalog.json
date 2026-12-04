@@ -109,6 +109,16 @@
       "description": null,
       "iconURL": null,
       "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/blocks/1.0/manifest.plist"
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "bundleIdentifier": "com.mindofplato.Studio",
+      "version": "1.0",
+      "build": "1",
+      "description": null,
+      "iconURL": null,
+      "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/studio/1.0/manifest.plist"
     }
   ]
 }
