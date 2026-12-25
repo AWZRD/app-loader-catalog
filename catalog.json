@@ -119,6 +119,16 @@
       "description": null,
       "iconURL": null,
       "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/studio/1.0/manifest.plist"
+    },
+    {
+      "id": "sonora",
+      "name": "Sonora",
+      "bundleIdentifier": "com.mindofplato.Sonora",
+      "version": "1.0",
+      "build": "2",
+      "description": null,
+      "iconURL": "https://awzrd.github.io/app-loader-catalog/apps/sonora/icon.png",
+      "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/sonora/1.0/manifest.plist"
     }
   ]
 }
