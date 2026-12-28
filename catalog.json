@@ -135,7 +135,7 @@
       "name": "Antropy",
       "bundleIdentifier": "com.mindofplato.Antropy",
       "version": "1.0",
-      "build": "80",
+      "build": "81",
       "description": null,
       "iconURL": "https://awzrd.github.io/app-loader-catalog/apps/antropy/icon.png",
       "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/antropy/1.0/manifest.plist"
