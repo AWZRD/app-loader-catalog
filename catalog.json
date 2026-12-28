@@ -105,9 +105,9 @@
       "name": "Antropy",
       "bundleIdentifier": "com.mindofplato.Blocks",
       "version": "1.0",
-      "build": "78",
+      "build": "79",
       "description": null,
-      "iconURL": null,
+      "iconURL": "https://awzrd.github.io/app-loader-catalog/apps/blocks/icon.png",
       "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/blocks/1.0/manifest.plist"
     },
     {
