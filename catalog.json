@@ -134,11 +134,11 @@
       "id": "antropy",
       "name": "Antropy",
       "bundleIdentifier": "com.mindofplato.Antropy",
-      "version": "1.0",
-      "build": "99",
+      "version": "1.1",
+      "build": "100",
       "description": null,
       "iconURL": "https://awzrd.github.io/app-loader-catalog/apps/antropy/icon.png",
-      "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/antropy/1.0/manifest.plist"
+      "manifestURL": "https://awzrd.github.io/app-loader-catalog/apps/antropy/1.1/manifest.plist"
     }
   ]
 }
